@@ -44,7 +44,8 @@ _B.S._ in Software Engineering. #h(1fr) GPA 4.0 (Top-1%) \
 
 *Model Fusion in LLMs*, _Researcher_  #h(1fr) 2025/04 - Present \
 #link("https://www.polyu.edu.hk/comp/")[Department of Computing, Hong Kong Polytechnic University]. #h(1fr) Advisor: #link("https://www4.comp.polyu.edu.hk/~hongxyang/")[Prof. Hongxia Yang]\
-_Research Topic_: Model Fusion, Alignment of LLMs, Reasoning in LLMs
+_Research Topic_: Model Fusion, Post-Training (On-Policy Distillation), Alignment and Reasoning in LLMs \
+- *Post-Training MOPD Lead, InfiX-V1 (209B-A14B MoE)*: Led full-vocabulary Multi-Teacher On-Policy Distillation (MOPD) fusing 10+ SFT/RL specialist teachers with prefix replay and an efficient three-stage pipeline (rank-local weight prefetching and hidden-state caching).
 
 *Trustworthy LLMs*, _Research Assistant_  #h(1fr) 2024/06 - 2025/03 \
 #link("https://www.hkust-gz.edu.cn/academics/hubs-and-thrust-areas/information-hub/artificial-intelligence/")[AI Thrust, The Hong Kong University of Science and Technology (Guangzhou)]. #h(1fr) Advisor: #link("https://scholar.google.com/citations?user=dbBKbXoAAAAJ&hl=en")[Prof. Xuming Hu]\
@@ -56,6 +57,10 @@ _Research Topic_: Linguistic Structure Prediction, Text2SQL (maintaining #link("
 
 == Selected Publications
 #chiline()
+
+#link("https://arxiv.org/abs/2611.41324")[*InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence*] \
+_InfiX AI (Post-Training MOPD Lead)_ #h(1fr) *Technical Report* 2026 \
+Trains a 209B-A14B MoE model via PACE and a two-stage merge + full-vocabulary MOPD post-training fusion pipeline.
 
 #link("https://arxiv.org/abs/2605.13030")[*FeatCal: Feature Calibration for Post-Merging Models*] #link("https://github.com/egangu/featcal")[[Code]] \
 _First Author_ #h(1fr) *NeurIPS* 2026 Spotlight (CCF-A) \

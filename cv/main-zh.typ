@@ -33,7 +33,8 @@ _软件工程学士。_ #h(1fr) GPA 4.0（前 1%） \
 
 *Model Fusion in LLMs*，_研究人员_ #h(1fr) 2025/04 - 至今 \
 #link("https://www.polyu.edu.hk/comp/")[香港理工大学计算学系]。 #h(1fr) 导师：#link("https://www4.comp.polyu.edu.hk/~hongxyang/")[杨红霞教授] \
-_研究方向_：Model Fusion、LLM Alignment、LLM Reasoning
+_研究方向_：Model Fusion、LLM Post-Training（On-Policy Distillation）、LLM Alignment 与 Reasoning \
+- *后训练 MOPD 负责人，InfiX-V1（209B-A14B MoE）*：主导全词表多教师在线策略蒸馏（MOPD），结合 prefix replay 融合 10+ SFT/RL 领域教师模型，并设计三阶段调度、rank-local 权重预取与隐状态缓存以降低显存开销。
 
 *Trustworthy LLMs*，_研究助理_ #h(1fr) 2024/06 - 2025/03 \
 #link("https://www.hkust-gz.edu.cn/academics/hubs-and-thrust-areas/information-hub/artificial-intelligence/")[香港科技大学（广州）人工智能学域]。 #h(1fr) 导师：#link("https://scholar.google.com/citations?user=dbBKbXoAAAAJ&hl=en")[胡旭明教授] \
@@ -45,6 +46,10 @@ _研究方向_：Linguistic Structure Prediction、Text2SQL（维护 #link("http
 
 == 代表性论文
 #chiline()
+
+#link("https://arxiv.org/abs/2611.41324")[*InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence*] \
+_InfiX AI（后训练 MOPD 负责人）_ #h(1fr) *技术报告* 2026 \
+基于 PACE 渐进式训练范式与两阶段 Model Merge + 全词表 MOPD 后训练融合管线，训练 209B-A14B MoE 模型。
 
 #link("https://arxiv.org/abs/2605.13030")[*FeatCal: Feature Calibration for Post-Merging Models*] #link("https://github.com/egangu/featcal")[[Code]] \
 _第一作者_ #h(1fr) *NeurIPS* 2026 Spotlight（CCF-A） \

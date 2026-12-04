@@ -19,9 +19,11 @@ redirect_from:
 
 Hi, my name is **Yanggan Gu ( [jɑŋ kan ku]，辜仰淦 in Chinese)**. I am currently a PhD student at [Hong Kong Polytechnic University (PolyU)](https://www.polyu.edu.hk/), advised by [Prof. Hongxia Yang](https://www4.comp.polyu.edu.hk/~hongxyang/). Before this, I received my Master's degree from Soochow University in 2025, advised by [Prof. Zhenghua Li](https://web.suda.edu.cn/zhli13/).
 
-My research trajectory began with syntactic and semantic parsing and has now shifted to Large Language Models (LLMs). My current research focuses on **model fusion** and **trustworthy AI**. I have published 12 top-tier conference papers, including ICML, NeurIPS, ACL, EMNLP, SIGIR, and COLING. I also serve as a reviewer for ICML, ICLR, NeurIPS, ARR, and TMLR.
+My research trajectory began with syntactic and semantic parsing and has now shifted to Large Language Models (LLMs). My current research focuses on **model fusion**, **LLM post-training (on-policy distillation)**, and **trustworthy AI**, including leading the Multi-Teacher On-Policy Distillation (MOPD) pipeline for **InfiX-V1** (209B-A14B MoE). I have published 12 top-tier conference papers, including ICML, NeurIPS, ACL, EMNLP, SIGIR, and COLING. I also serve as a reviewer for ICML, ICLR, NeurIPS, ARR, and TMLR.
 
 # 🔥 News {#news}
+
+- *2026.11*: &nbsp;🚀 **InfiX-V1** (209B-A14B MoE) is released! I led the post-training **Multi-Teacher On-Policy Distillation (MOPD)** pipeline, fusing 10+ specialist teachers into a unified model ([Technical Report](https://arxiv.org/abs/2611.41324)).
 
 - *2026.10*: &nbsp;🏅 Recognized as a **Top Reviewer at NeurIPS 2026**!
 - *2026.09*: &nbsp;📑 [SMAT: Simple and Efficient Merge-Aware Training](https://arxiv.org/abs/2609.33437) is now available on arXiv, with [code](https://github.com/egangu/smat) and [models and data](https://huggingface.co/collections/yanggangu/smat-simple-and-efficient-merge-aware-training).
@@ -34,6 +36,8 @@ My research trajectory began with syntactic and semantic parsing and has now shi
 # 📝 Publications {#publications}
 
 ### 2026
+
+- [Tech1] 🚀 <strong>InfiX AI</strong> (<strong class="author-highlight">Yanggan Gu</strong>, <em>Post-Training MOPD Lead</em>). <em>InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence.</em> Technical Report, arXiv 2026. 🔗[[Paper]](https://arxiv.org/abs/2611.41324)
 
 - [C12] 📝 Pengkai Wang, Wei-Wei Zhang, Yan Li, Min Tang, Zhitian Hou, Zeyu Liu, Guanghao Zhu, Yuanyi Wang, <strong class="author-highlight">Yanggan Gu</strong>, Wenjun Wang, Minheng Ni, Congkai Xie, Zhijie Sang, Jianmin Wu, Ying Sun, Hongxia Yang. <em>NPCBench: A Clinical Apprenticeship Benchmark for Multimodal Care-Pathway Reasoning in Nasopharyngeal Carcinoma.</em> In <strong>NeurIPS 2026 Evaluations and Datasets Track</strong>. 🔗[[Paper]](https://arxiv.org/abs/2611.08369)
 
