@@ -23,7 +23,7 @@ My research trajectory began with syntactic and semantic parsing and has now shi
 
 # 🔥 News {#news}
 
-- *2026.11*: &nbsp;🚀 **InfiX-V1** (209B-A14B MoE) is released! I led the post-training **Multi-Teacher On-Policy Distillation (MOPD)** pipeline, fusing 10+ specialist teachers into a unified model ([Technical Report](https://arxiv.org/abs/2611.41324)).
+- *2026.11*: &nbsp;🚀 **InfiX-V1** (209B-A14B MoE) is released! I led the post-training **Multi-Teacher On-Policy Distillation (MOPD)** pipeline, fusing 10+ specialist teachers into a unified model that outperforms **DeepSeek-V4-Flash (0731)** with a smaller model size and lower training cost ([Technical Report](https://arxiv.org/abs/2611.41324)).
 
 - *2026.10*: &nbsp;🏅 Recognized as a **Top Reviewer at NeurIPS 2026**!
 - *2026.09*: &nbsp;📑 [SMAT: Simple and Efficient Merge-Aware Training](https://arxiv.org/abs/2609.33437) is now available on arXiv, with [code](https://github.com/egangu/smat) and [models and data](https://huggingface.co/collections/yanggangu/smat-simple-and-efficient-merge-aware-training).
