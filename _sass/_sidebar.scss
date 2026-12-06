@@ -2,28 +2,14 @@
    SIDEBAR
    ========================================================================== */
 
-/*
-   Default
-   ========================================================================== */
-
 .sidebar {
-  -webkit-transform: translate3d(0, 0 , 0);
-          transform: translate3d(0, 0 , 0);
-
   @include clearfix();
-  margin-bottom: 1em;
+  margin-bottom: 1.25em;
 
   @include breakpoint($large) {
-    @include span(2 of 12);
+    @include span(2.2 of 12);
     opacity: 1;
-    -webkit-transition: opacity 0.2s ease-in-out;
-            transition: opacity 0.2s ease-in-out;
-
-    &:hover {
-      opacity: 1;
-    }
   }
-
 
   @include breakpoint($x-large) {
     padding-right: 0;
@@ -40,7 +26,7 @@
 
   p, li {
     font-family: $sans-serif;
-    font-size: $type-size-6;
+    font-size: 0.92em;
     line-height: 1.5;
   }
 
@@ -68,22 +54,29 @@
 /*
    Author profile and links
    ========================================================================== */
-.profile_box{
+
+.profile_box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 0.9rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  background-color: #f8fafc;
+
   @include breakpoint($large) {
     display: block;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background-color: transparent;
   }
-  display: flex;
-  justify-content: flex-start;
-  align-content: flex-start;
-  align-items: center;
 }
 
 .author__avatar {
-  display: table-cell;
-  vertical-align: top;
-  width: 75px;
-  // set width only, for non-square avatars
-  // height: 36px;
+  flex: 0 0 auto;
+  width: 64px;
 
   @include breakpoint($large) {
     display: block;
@@ -92,24 +85,30 @@
   }
 
   img {
-    max-width: 175px;
-    min-width: 75px;
+    display: block;
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
     border-radius: 50%;
+    border: 2px solid #ffffff;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
 
     @include breakpoint($large) {
-      padding: 5px;
+      width: 168px;
+      height: 168px;
+      max-width: 168px;
+      padding: 4px;
+      background: #ffffff;
       border: 1px solid $border-color;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
     }
   }
 }
 
 .author__content {
-  display: table-cell;
-  vertical-align: top;
-  padding-left: 10px;
-  min-width: 120px;
-  // padding-right: 25px;
-  line-height: 1;
+  flex: 1 1 150px;
+  min-width: 0;
+  line-height: 1.25;
 
   @include breakpoint($large) {
     display: block;
@@ -121,60 +120,73 @@
 
 .author__name {
   margin: 0;
+  color: $darker-gray;
 
   @include breakpoint($large) {
-    margin-top: 10px;
-    margin-bottom: 10px;
+    margin-top: 14px;
+    margin-bottom: 6px;
   }
 }
 
 .sidebar .author__name {
   font-family: $sans-serif;
-  font-size: 1.2em;
+  font-size: 1.22em;
   font-weight: 700;
+  letter-spacing: -0.015em;
 }
 
 .author__bio {
-  margin: 0;
-  font-weight: 600;
+  margin: 0.25em 0 0;
+  color: $gray;
+  font-size: 0.92em;
+  font-weight: 500;
 
   @include breakpoint($large) {
-    margin-top: 10px;
-    margin-bottom: 20px;
+    margin-top: 4px;
+    margin-bottom: 14px;
   }
+}
+
+.author__tagline-item {
+  margin-bottom: 0.75em;
 }
 
 .author__tagline {
   display: flex;
-  flex-direction: column;
-  gap: 0.1em;
-  margin-bottom: 1em;
-  font-weight: 600;
-  line-height: 1.35;
+  flex-wrap: wrap;
+  gap: 0.35em;
+  margin-bottom: 0.35em;
+  line-height: 1.3;
 
   span {
+    display: inline-block;
+    padding: 0.18em 0.55em;
+    color: $info-color;
+    font-size: 0.82em;
+    font-weight: 600;
     white-space: nowrap;
+    background-color: rgba(30, 64, 175, 0.07);
+    border: 1px solid rgba(30, 64, 175, 0.16);
+    border-radius: 999px;
   }
 }
 
 .author__urls-wrapper {
   position: relative;
-  display: table-cell;
-  vertical-align: middle;
   font-family: $sans-serif;
   z-index: 10;
-  position: relative;
   margin-left: auto;
-  cursor: pointer;
 
-  li:last-child {
-    a {
-      margin-bottom: 0;
-    }
+  @include breakpoint(max-width 560px) {
+    flex: 1 1 100%;
+    margin-left: 0;
+    padding-top: 0.55rem;
+    border-top: 1px solid $border-color;
   }
 
   @include breakpoint($large) {
     display: block;
+    margin-left: 0;
   }
 
   button {
@@ -187,22 +199,22 @@
   }
 }
 
+.svg-fw {
+  display: inline-block;
+  width: 1.25em;
+  height: 1em;
+  vertical-align: -0.125em;
+  text-align: center;
+}
+
 .author__urls {
   display: none;
-  position: absolute;
-  right: 0;
-  margin-top: 15px;
-  padding: 10px;
+  margin: 0;
+  padding: 0;
   list-style-type: none;
-  border: 1px solid $border-color;
-  border-radius: $border-radius;
-  background: #fff;
-  z-index: -1;
-  box-shadow: 0 0 10px rgba(#000, 0.25);
-  cursor: default;
 
   @include breakpoint($large) {
-    display: block;
+    display: block !important;
     position: relative;
     margin: 0;
     padding: 0;
@@ -211,77 +223,79 @@
     box-shadow: none;
   }
 
-  &:before {
-    display: block;
-    content: "";
-    position: absolute;
-    top: -11px;
-    left: calc(50% - 10px);
-    width: 0;
-    border-style: solid;
-    border-width: 0 10px 10px;
-    border-color: $border-color transparent;
-    z-index: 0;
-
-    @include breakpoint($large) {
-      display: none;
-    }
-  }
-
-  &:after {
-    display: block;
-    content: "";
-    position: absolute;
-    top: -10px;
-    left: calc(50% - 10px);
-    width: 0;
-    border-style: solid;
-    border-width: 0 10px 10px;
-    border-color: #fff transparent;
-    z-index: 1;
-
-    @include breakpoint($large) {
-      display: none;
-    }
-  }
-
   li {
-    font-weight: 600;
+    margin-bottom: 0.2em;
+    color: #475569;
+    font-weight: 500;
     white-space: nowrap;
   }
 
+  .author__meta-item {
+    padding: 3px 0;
+    color: $gray;
+    font-size: 0.92em;
+  }
+
   a {
-    display: block;
-    margin-bottom: 5px;
-    padding-right: 5px;
-    padding-top: 2px;
-    padding-bottom: 2px;
-    color: inherit;
-    font-size: $type-size-6;
-    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.45em;
+    margin-bottom: 2px;
+    padding: 4px 6px;
+    margin-left: -6px;
+    color: #334155;
+    font-size: 0.94em;
+    font-weight: 500;
     text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+
+    i, .svg-fw {
+      color: $gray;
+      transition: color 0.15s ease;
+    }
 
     &:hover {
-      text-decoration: underline;
+      color: $info-color;
+      background-color: #f1f5f9;
+      text-decoration: none;
+
+      i, .svg-fw {
+        color: $info-color;
+      }
     }
   }
 }
 
-.author__urls_sm{
-  padding: .25em;
-  font-size: 1.3em;
+.author__urls_sm {
   display: flex;
-  flex-wrap: nowrap;
-  gap: .25em;
+  flex-wrap: wrap;
+  gap: 0.4rem;
   align-items: center;
+
   a {
-    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    color: #334155;
+    font-size: 1.05rem;
     line-height: 1;
     text-decoration: none;
+    background-color: #ffffff;
+    border: 1px solid $border-color;
+    border-radius: 8px;
+    transition: all 0.15s ease;
+
     &:hover {
-      text-decoration: underline;
+      color: $info-color;
+      border-color: rgba(30, 64, 175, 0.35);
+      background-color: rgba(30, 64, 175, 0.05);
+      text-decoration: none;
     }
   }
+
   @include breakpoint($large) {
     display: none;
   }
@@ -322,10 +336,19 @@
 }
 
 .author__visit-counter {
-  margin-top: 0.35em;
+  margin-top: 0.55em;
+  padding-top: 0.55em;
+  border-top: 1px solid $border-color;
+  color: $gray !important;
+  font-size: 0.88em;
+
+  i {
+    margin-right: 0.4em;
+  }
 }
 
 .author__visit-count {
   color: $info-color;
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
 }
