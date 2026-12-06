@@ -383,68 +383,37 @@ $scroll_offset: 3.5rem;
 /* Marine Life / Personal interest feature card */
 .marine-card {
   display: grid;
-  grid-template-columns: 1fr;
-  row-gap: 1.15rem;
-  margin-top: 0.75rem;
-  padding: 1.25rem 1.35rem;
-  background: linear-gradient(135deg, #f8fbff 0%, #eff6ff 100%);
+  grid-template-columns: 96px 1fr;
+  column-gap: 1.1rem;
+  align-items: center;
+  max-width: 680px;
+  margin-top: 0.65rem;
+  padding: 0.7rem 1rem;
+  background: linear-gradient(135deg, #f8fbff 0%, #f1f7ff 100%);
   border: 1px solid #dbeafe;
-  border-radius: 12px;
+  border-radius: 10px;
 
-  @include breakpoint($medium) {
-    grid-template-columns: 1fr 235px;
-    column-gap: 1.6rem;
-    align-items: center;
-    padding: 1.35rem 1.55rem;
+  @include breakpoint(max-width 420px) {
+    grid-template-columns: 84px 1fr;
+    column-gap: 0.85rem;
+    padding: 0.65rem 0.85rem;
   }
 
   &__body {
     min-width: 0;
 
     p {
-      margin: 0 0 0.9rem !important;
-      color: #1e293b;
-      line-height: 1.72;
-    }
-  }
-
-  &__tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem;
-
-    span {
-      display: inline-flex;
-      align-items: center;
-      padding: 0.2rem 0.62rem;
-      color: #0369a1;
-      font-size: 0.82em;
-      font-weight: 600;
-      white-space: nowrap;
-      background-color: rgba(255, 255, 255, 0.88);
-      border: 1px solid rgba(3, 105, 161, 0.2);
-      border-radius: 999px;
+      margin: 0 !important;
+      color: #334155;
+      font-size: 0.95em;
+      line-height: 1.65;
     }
   }
 
   &__media {
     display: block !important;
     width: 100%;
-    max-width: 260px;
-    margin: 0 auto !important;
-
-    @include breakpoint($medium) {
-      max-width: 235px;
-    }
-
-    figcaption {
-      margin: 0.45rem 0 0 !important;
-      color: #64748b;
-      font-family: $sans-serif;
-      font-size: 0.8em;
-      line-height: 1.35;
-      text-align: center;
-    }
+    margin: 0 !important;
   }
 
   &__photo-link {
@@ -458,14 +427,14 @@ $scroll_offset: 3.5rem;
       height: auto;
       margin: 0 !important;
       border: 2px solid #ffffff;
-      border-radius: 10px;
-      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12);
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.1);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
     &:hover img {
       transform: translateY(-2px);
-      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.16);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.15);
     }
   }
 }

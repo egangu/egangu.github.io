@@ -76,7 +76,7 @@
 
 .author__avatar {
   flex: 0 0 auto;
-  width: 64px;
+  width: 60px;
 
   @include breakpoint($large) {
     display: block;
@@ -86,20 +86,21 @@
 
   img {
     display: block;
-    width: 64px;
-    height: 64px;
+    width: 60px;
+    height: 75px;
     object-fit: cover;
-    border-radius: 50%;
+    border-radius: 10px;
     border: 2px solid #ffffff;
     box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
 
     @include breakpoint($large) {
-      width: 168px;
-      height: 168px;
-      max-width: 168px;
-      padding: 4px;
+      width: 172px;
+      height: 215px;
+      max-width: 172px;
+      padding: 3px;
       background: #ffffff;
       border: 1px solid $border-color;
+      border-radius: 14px;
       box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
     }
   }
