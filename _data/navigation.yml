@@ -18,5 +18,8 @@ main:
   - title: "Education"
     url: "/#education"
 
+  - title: "Marine Life"
+    url: "/#marine-life"
+
   - title: "CV"
     url: "/cv/"

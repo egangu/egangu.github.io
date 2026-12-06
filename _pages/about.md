@@ -449,3 +449,25 @@ redirect_from:
     <div class="timeline-body"><strong>B.S. in Software Engineering</strong>, Guangdong University of Technology</div>
   </li>
 </ul>
+
+# 🐋 Marine Life {#marine-life}
+
+<div class="marine-card">
+  <div class="marine-card__body">
+    <p>
+      Outside of research, I have a deep fascination with <strong>marine life and ocean worlds</strong>. From gentle giants like <strong>whale sharks</strong> and gliding <strong>rays</strong> to quirky deep-sea creatures (including the little anglerfish in this site&rsquo;s favicon), spending an unhurried afternoon watching ocean life at aquariums or along the coast is my favorite way to recharge and stay curious.
+    </p>
+    <div class="marine-card__tags">
+      <span>🐋 Whale Sharks</span>
+      <span>🪸 Ocean Ecosystems</span>
+      <span>🐙 Cephalopods</span>
+      <span>🏮 Deep-Sea Creatures</span>
+    </div>
+  </div>
+  <figure class="marine-card__media">
+    <a href="/images/marine-life.jpg" class="marine-card__photo-link" title="Saying hello to a whale shark and eagle rays.">
+      <img src="/images/marine-life.jpg" alt="Yanggan Gu pointing up at a whale shark with rays swimming behind in a deep-blue aquarium tank" loading="lazy">
+    </a>
+    <figcaption>Saying hello to a whale shark and rays.</figcaption>
+  </figure>
+</div>
