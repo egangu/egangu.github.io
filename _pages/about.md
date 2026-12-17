@@ -40,7 +40,7 @@ redirect_from:
   </li>
   <li>
     <span class="timeline-date">2026.09</span>
-    <div class="timeline-body">🎉 Three papers accepted to <strong>NeurIPS 2026</strong>: <strong>FeatCal</strong> <span class="pub-badge">Spotlight</span>, <strong>Geometry Conflict</strong>, and <strong>NPCBench</strong> (Evaluations and Datasets Track)!</div>
+    <div class="timeline-body">🎉 Three papers accepted to <strong>NeurIPS 2026</strong>: <strong>FeatCal</strong> <span class="pub-badge" title="292 of 30,709 main-track submissions">Spotlight · 0.95%</span>, <strong>Geometry Conflict</strong>, and <strong>NPCBench</strong> (Evaluations and Datasets Track)!</div>
   </li>
   <li>
     <span class="timeline-date">2026.08</span>
@@ -52,7 +52,7 @@ redirect_from:
   </li>
   <li>
     <span class="timeline-date">2025.09</span>
-    <div class="timeline-body">🎉 Two papers accepted to <strong>NeurIPS 2025</strong>: <strong>InfiFPO</strong> <span class="pub-badge">Spotlight</span> and <strong>InfiGFusion</strong>!</div>
+    <div class="timeline-body">🎉 Two papers accepted to <strong>NeurIPS 2025</strong>: <strong>InfiFPO</strong> <span class="pub-badge" title="688 of 21,575 main-track submissions">Spotlight · 3.19%</span> and <strong>InfiGFusion</strong>!</div>
   </li>
   <li>
     <span class="timeline-date">2025.05</span>
@@ -186,7 +186,7 @@ redirect_from:
           <div class="pub-title">FeatCal: Feature Calibration for Post-Merging Models</div>
           <div class="pub-authors"><strong class="author-highlight">Yanggan Gu</strong>, Shuo Cai, Zihao Wang, Wenjun Wang, Yuanyi Wang, Pengkai Wang, Sirui Huang, Su Lu, Jianmin Wu, Hongxia Yang</div>
           <div class="pub-venue-row">
-            <span class="pub-venue"><strong>NeurIPS 2026</strong> <span class="pub-badge">Spotlight</span></span>
+            <span class="pub-venue"><strong>NeurIPS 2026</strong> <span class="pub-badge">Spotlight</span> <span class="pub-rate">(0.95% of main-track submissions)</span></span>
             <span class="pub-links">
               <a class="pub-link" href="https://arxiv.org/abs/2605.13030" target="_blank" rel="noopener">Paper</a>
               <a class="pub-link" href="https://github.com/egangu/featcal" target="_blank" rel="noopener">Code</a>
@@ -326,7 +326,7 @@ redirect_from:
           <div class="pub-title">InfiFPO: Implicit Model Fusion via Preference Optimization in Large Language Models</div>
           <div class="pub-authors"><strong class="author-highlight">Yanggan Gu</strong>, Yuanyi Wang, Zhaoyi Yan, Yiming Zhang, Qi Zhou, Fei Wu, Hongxia Yang</div>
           <div class="pub-venue-row">
-            <span class="pub-venue"><strong>NeurIPS 2025</strong> <span class="pub-badge">Spotlight</span></span>
+            <span class="pub-venue"><strong>NeurIPS 2025</strong> <span class="pub-badge">Spotlight</span> <span class="pub-rate">(3.19% of main-track submissions)</span></span>
             <span class="pub-links">
               <a class="pub-link" href="https://arxiv.org/abs/2505.13878" target="_blank" rel="noopener">Paper</a>
               <a class="pub-link" href="https://github.com/InfiXAI/InfiFPO" target="_blank" rel="noopener">Project</a>

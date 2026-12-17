@@ -56,11 +56,11 @@ _InfiX AI（后训练 MOPD 负责人）_ #h(1fr) *技术报告* 2026 \
 基于 PACE 渐进式训练范式与两阶段 Model Merge + 全词表 MOPD 后训练融合管线，训练 209B-A14B MoE 模型。
 
 #link("https://arxiv.org/abs/2605.13030")[*FeatCal: Feature Calibration for Post-Merging Models*] #link("https://github.com/egangu/featcal")[[Code]] \
-_第一作者_ #h(1fr) *NeurIPS* 2026 Spotlight（占主会有效投稿的 0.95%） \
+_第一作者_ #h(1fr) *NeurIPS* 2026 *Spotlight*（占主会有效投稿的 0.95%） \
 通过逐层闭式更新校准合并模型，降低 feature drift，无需梯度下降。
 
 #link("https://arxiv.org/abs/2505.13878")[*InfiFPO: Implicit Model Fusion via Preference Optimization in Large Language Models*] #link("https://github.com/InfiXAI/InfiFPO")[[Project]] \
-_第一作者_ #h(1fr) *NeurIPS* 2025 Spotlight（占主会有效投稿的 3.19%） \
+_第一作者_ #h(1fr) *NeurIPS* 2025 *Spotlight*（占主会有效投稿的 3.19%） \
 提出基于 Preference Optimization 的 sequence-level probability fusion，并在 11 个 benchmarks 上进行验证。
 
 #link("https://arxiv.org/abs/2609.33437")[*SMAT: Simple and Efficient Merge-Aware Training*] #link("https://github.com/egangu/smat")[[Code]] #link("https://huggingface.co/collections/yanggangu/smat-simple-and-efficient-merge-aware-training")[[HF]] \

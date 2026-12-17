@@ -56,11 +56,11 @@ _InfiX AI (Post-Training MOPD Lead)_ #h(1fr) *Technical Report* 2026 \
 Trains a 209B-A14B MoE model via PACE and a two-stage merge + full-vocabulary MOPD post-training fusion pipeline.
 
 #link("https://arxiv.org/abs/2605.13030")[*FeatCal: Feature Calibration for Post-Merging Models*] #link("https://github.com/egangu/featcal")[[Code]] \
-_First Author_ #h(1fr) *NeurIPS* 2026 Spotlight (0.95% of main-track submissions) \
+_First Author_ #h(1fr) *NeurIPS* 2026 *Spotlight* (0.95% of main-track submissions) \
 Calibrates merged models layer by layer with closed-form updates to reduce feature drift without gradient descent.
 
 #link("https://arxiv.org/abs/2505.13878")[*InfiFPO: Implicit Model Fusion via Preference Optimization in Large Language Models*] #link("https://github.com/InfiXAI/InfiFPO")[[Project]] \
-_First Author_ #h(1fr) *NeurIPS* 2025 Spotlight (3.19% of main-track submissions) \
+_First Author_ #h(1fr) *NeurIPS* 2025 *Spotlight* (3.19% of main-track submissions) \
 Introduces sequence-level probability fusion through preference optimization and validates it on 11 benchmarks.
 
 #link("https://arxiv.org/abs/2609.33437")[*SMAT: Simple and Efficient Merge-Aware Training*] #link("https://github.com/egangu/smat")[[Code]] #link("https://huggingface.co/collections/yanggangu/smat-simple-and-efficient-merge-aware-training")[[HF]] \
