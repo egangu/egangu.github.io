@@ -78,7 +78,7 @@ redirect_from:
         <span class="pub-id">C17</span>
         <div class="pub-content">
           <div class="pub-title">SMAT: Simple and Efficient Merge-Aware Training</div>
-          <div class="pub-authors"><strong class="author-highlight">Yanggan Gu (Co-1st)</strong>, Yuanyi Wang (Co-1st), Zhen Li, Shuo Cai, Yuhang Liu, Junzhuo Li, Zihao Wang, Hongxia Yang</div>
+          <div class="pub-authors"><strong class="author-highlight">Yanggan Gu (First Author)</strong>, Yuanyi Wang (Co-1st), Zhen Li, Shuo Cai, Yuhang Liu, Junzhuo Li, Zihao Wang, Hongxia Yang</div>
           <div class="pub-venue-row">
             <span class="pub-venue"><strong>ICLR 2027</strong></span>
             <span class="pub-links">
