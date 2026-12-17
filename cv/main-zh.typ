@@ -56,11 +56,11 @@ _InfiX AI（后训练 MOPD 负责人）_ #h(1fr) *技术报告* 2026 \
 基于 PACE 渐进式训练范式与两阶段 Model Merge + 全词表 MOPD 后训练融合管线，训练 209B-A14B MoE 模型。
 
 #link("https://arxiv.org/abs/2605.13030")[*FeatCal: Feature Calibration for Post-Merging Models*] #link("https://github.com/egangu/featcal")[[Code]] \
-_第一作者_ #h(1fr) *NeurIPS* 2026 Spotlight（CCF-A） \
+_第一作者_ #h(1fr) *NeurIPS* 2026 Spotlight \
 通过逐层闭式更新校准合并模型，降低 feature drift，无需梯度下降。
 
 #link("https://arxiv.org/abs/2505.13878")[*InfiFPO: Implicit Model Fusion via Preference Optimization in Large Language Models*] #link("https://github.com/InfiXAI/InfiFPO")[[Project]] \
-_第一作者_ #h(1fr) *NeurIPS* 2025 Spotlight（CCF-A） \
+_第一作者_ #h(1fr) *NeurIPS* 2025 Spotlight \
 提出基于 Preference Optimization 的 sequence-level probability fusion，并在 11 个 benchmarks 上进行验证。
 
 #link("https://arxiv.org/abs/2609.33437")[*SMAT: Simple and Efficient Merge-Aware Training*] #link("https://github.com/egangu/smat")[[Code]] #link("https://huggingface.co/collections/yanggangu/smat-simple-and-efficient-merge-aware-training")[[HF]] \
@@ -72,15 +72,15 @@ _共同第一作者_ #h(1fr) *ICLR* 2027 \
 用专家模型的权重指导低比特量化，并以合并后的权重为锚点，限制量化偏差。
 
 #link("https://arxiv.org/abs/2509.24244")[*Model Merging Scaling Laws in Large Language Models*] #link("https://github.com/InfiXAI/Merging-Scaling-Law")[[Code]] \
-_共同第一作者_ #h(1fr) *ICML* 2026（CCF-A） \
+_共同第一作者_ #h(1fr) *ICML* 2026 \
 建立 Model Merging Scaling Laws，预测不同 model sizes、expert counts 和 data regimes 下的 model-merging performance。
 
 #link("https://aclanthology.org/2025.findings-acl.822/")[*Capturing Nuanced Preferences: Preference-Aligned Distillation for Small Language Models*] #link("https://github.com/EganGu/PAD")[[Code]] \
-_第一作者_ #h(1fr) *ACL* 2025 Findings（CCF-A） \
+_第一作者_ #h(1fr) *ACL* 2025 Findings \
 将完整的 preference distributions 蒸馏至 small language models，实现更精细的 preference alignment。
 
 #link("https://aclanthology.org/2025.findings-acl.391/")[*StructFact: Reasoning Factual Knowledge from Structured Data with Large Language Models*] #link("https://github.com/EganGu/StructFact")[[Code]] \
-_共同第一作者_ #h(1fr) *ACL* 2025 Findings（CCF-A） \
+_共同第一作者_ #h(1fr) *ACL* 2025 Findings \
 提出 StructFact：包含 13,407 个 queries，用于评测 heterogeneous structured knowledge 上的 reasoning。
 
 == 荣誉与奖励

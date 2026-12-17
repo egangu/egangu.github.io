@@ -56,11 +56,11 @@ _InfiX AI (Post-Training MOPD Lead)_ #h(1fr) *Technical Report* 2026 \
 Trains a 209B-A14B MoE model via PACE and a two-stage merge + full-vocabulary MOPD post-training fusion pipeline.
 
 #link("https://arxiv.org/abs/2605.13030")[*FeatCal: Feature Calibration for Post-Merging Models*] #link("https://github.com/egangu/featcal")[[Code]] \
-_First Author_ #h(1fr) *NeurIPS* 2026 Spotlight (CCF-A) \
+_First Author_ #h(1fr) *NeurIPS* 2026 Spotlight \
 Calibrates merged models layer by layer with closed-form updates to reduce feature drift without gradient descent.
 
 #link("https://arxiv.org/abs/2505.13878")[*InfiFPO: Implicit Model Fusion via Preference Optimization in Large Language Models*] #link("https://github.com/InfiXAI/InfiFPO")[[Project]] \
-_First Author_ #h(1fr) *NeurIPS* 2025 Spotlight (CCF-A) \
+_First Author_ #h(1fr) *NeurIPS* 2025 Spotlight \
 Introduces sequence-level probability fusion through preference optimization and validates it on 11 benchmarks.
 
 #link("https://arxiv.org/abs/2609.33437")[*SMAT: Simple and Efficient Merge-Aware Training*] #link("https://github.com/egangu/smat")[[Code]] #link("https://huggingface.co/collections/yanggangu/smat-simple-and-efficient-merge-aware-training")[[HF]] \
@@ -72,15 +72,15 @@ _Co-first Author_ #h(1fr) *ICLR* 2027 \
 Uses expert weights to guide low-bit quantization while limiting deviations from the merged weights.
 
 #link("https://arxiv.org/abs/2509.24244")[*Model Merging Scaling Laws in Large Language Models*] #link("https://github.com/InfiXAI/Merging-Scaling-Law")[[Code]] \
-_Co-first Author_ #h(1fr) *ICML* 2026 (CCF-A) \
+_Co-first Author_ #h(1fr) *ICML* 2026 \
 Develops scaling laws that predict model-merging performance across model sizes, expert counts, and data regimes.
 
 #link("https://aclanthology.org/2025.findings-acl.822/")[*Capturing Nuanced Preferences: Preference-Aligned Distillation for Small Language Models*] #link("https://github.com/EganGu/PAD")[[Code]] \
-_First Author_ #h(1fr) *ACL* 2025 Findings (CCF-A) \
+_First Author_ #h(1fr) *ACL* 2025 Findings \
 Distills full preference distributions into small language models for more precise preference alignment.
 
 #link("https://aclanthology.org/2025.findings-acl.391/")[*StructFact: Reasoning Factual Knowledge from Structured Data with Large Language Models*] #link("https://github.com/EganGu/StructFact")[[Code]] \
-_Co-first Author_ #h(1fr) *ACL* 2025 Findings (CCF-A) \
+_Co-first Author_ #h(1fr) *ACL* 2025 Findings \
 Introduces StructFact, a 13,407-query benchmark for reasoning over heterogeneous structured knowledge.
 
 == Honors and Awards
