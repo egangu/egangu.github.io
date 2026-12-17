@@ -67,6 +67,10 @@ _第一作者_ #h(1fr) *NeurIPS* 2025 Spotlight（CCF-A） \
 _共同第一作者_ #h(1fr) *ICLR* 2027 \
 通过模拟 Scale、Mask 和 Perturb 操作训练 merge-aware experts，训练开销不足 2%。
 
+#link("https://arxiv.org/abs/2605.16882")[*E-PMQ: Expert-Guided Post-Merge Quantization with Merged-Weight Anchoring*] #link("https://github.com/wwjzhy/E-PMQ")[[Code]] \
+_共同第一作者_ #h(1fr) *ICLR* 2027 \
+用专家模型的权重指导低比特量化，并以合并后的权重为锚点，限制量化偏差。
+
 #link("https://arxiv.org/abs/2509.24244")[*Model Merging Scaling Laws in Large Language Models*] #link("https://github.com/InfiXAI/Merging-Scaling-Law")[[Code]] \
 _共同第一作者_ #h(1fr) *ICML* 2026（CCF-A） \
 建立 Model Merging Scaling Laws，预测不同 model sizes、expert counts 和 data regimes 下的 model-merging performance。

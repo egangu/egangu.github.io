@@ -67,6 +67,10 @@ Introduces sequence-level probability fusion through preference optimization and
 _Co-first Author_ #h(1fr) *ICLR* 2027 \
 Trains merge-aware experts by simulating Scale, Mask, and Perturb operations, with under 2% training-time overhead.
 
+#link("https://arxiv.org/abs/2605.16882")[*E-PMQ: Expert-Guided Post-Merge Quantization with Merged-Weight Anchoring*] #link("https://github.com/wwjzhy/E-PMQ")[[Code]] \
+_Co-first Author_ #h(1fr) *ICLR* 2027 \
+Uses expert weights to guide low-bit quantization while limiting deviations from the merged weights.
+
 #link("https://arxiv.org/abs/2509.24244")[*Model Merging Scaling Laws in Large Language Models*] #link("https://github.com/InfiXAI/Merging-Scaling-Law")[[Code]] \
 _Co-first Author_ #h(1fr) *ICML* 2026 (CCF-A) \
 Develops scaling laws that predict model-merging performance across model sizes, expert counts, and data regimes.
