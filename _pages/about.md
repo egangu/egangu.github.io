@@ -15,13 +15,17 @@ redirect_from:
     Hi, my name is <strong>Yanggan Gu</strong> (<span class="ipa">[jɑŋ kan ku]</span>, <strong>辜仰淦</strong> in Chinese). I am currently a PhD student in the Department of Computing at <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University (PolyU)</a>, advised by <a href="https://www4.comp.polyu.edu.hk/~hongxyang/">Prof. Hongxia Yang</a>. Prior to joining PolyU, I received my M.S. degree from Soochow University in 2025, advised by <a href="https://web.suda.edu.cn/zhli13/">Prof. Zhenghua Li</a>, and my B.S. degree from Guangdong University of Technology in 2022.
   </p>
   <p>
-    My research trajectory began with syntactic and semantic parsing and now centers on <strong>Large Language Models (LLMs)</strong>. Specifically, I work on <strong>model fusion</strong>, <strong>LLM post-training (on-policy distillation)</strong>, and <strong>trustworthy AI</strong>—including leading the Multi-Teacher On-Policy Distillation (MOPD) pipeline for <strong>InfiX-V1</strong> (209B-A14B MoE). I have published 12 papers at top-tier conferences including ICML, NeurIPS, ACL, EMNLP, SIGIR, and COLING, and serve as a reviewer for ICML, ICLR, NeurIPS (<em>Top Reviewer 2026</em>), ARR, and TMLR.
+    My research trajectory began with syntactic and semantic parsing and now centers on <strong>Large Language Models (LLMs)</strong>. Specifically, I work on <strong>model fusion</strong>, <strong>LLM post-training (on-policy distillation)</strong>, and <strong>trustworthy AI</strong>—including leading the Multi-Teacher On-Policy Distillation (MOPD) pipeline for <strong>InfiX-V1</strong> (209B-A14B MoE). I have co-authored 17 papers accepted at conferences including ICLR, ICML, NeurIPS, ACL, EMNLP, SIGIR, and COLING. I serve as a reviewer for ICML, ICLR, NeurIPS (<em>Top Reviewer 2026</em>), ARR, and TMLR.
   </p>
 </div>
 
 # 🔥 News {#news}
 
 <ul class="timeline-list news-list">
+  <li>
+    <span class="timeline-date">2026.12</span>
+    <div class="timeline-body">🎉 Five papers accepted to <strong>ICLR 2027</strong> (<a href="https://openreview.net/forum?id=XXErbp05BV">SMAT</a>, <a href="https://openreview.net/forum?id=aDeYmEcvv2">E-PMQ</a>, <a href="https://openreview.net/forum?id=zJmgE0FUS0">MergeCodec</a>, <a href="https://openreview.net/forum?id=3TkUHSFp3e">TRIAGE</a>, and <a href="https://openreview.net/forum?id=LRxVjdFXTa">Beyond Captions</a>)!</div>
+  </li>
   <li>
     <span class="timeline-date">2026.11</span>
     <div class="timeline-body">🚀 <strong>InfiX-V1</strong> (209B-A14B MoE) is released! I led the post-training <strong>Multi-Teacher On-Policy Distillation (MOPD)</strong> pipeline, fusing 10+ specialist teachers into a unified model that outperforms <strong>DeepSeek-V4-Flash (0731)</strong> with a smaller model size and lower training cost (<a href="https://arxiv.org/abs/2611.41324">Technical Report</a>).</div>
@@ -59,12 +63,102 @@ redirect_from:
 <div class="section-header" id="publications">
   <h1>📝 Publications</h1>
   <div class="pub-filter" role="tablist" aria-label="Filter publications">
-    <button type="button" class="pub-filter__btn is-active" data-filter="all" role="tab" aria-selected="true">All <span class="pub-filter__count">20</span></button>
+    <button type="button" class="pub-filter__btn is-active" data-filter="all" role="tab" aria-selected="true">All <span class="pub-filter__count">22</span></button>
     <button type="button" class="pub-filter__btn" data-filter="selected" role="tab" aria-selected="false">Selected / Lead <span class="pub-filter__count">10</span></button>
   </div>
 </div>
 
 <p class="pub-note"><em>Co-1st</em> denotes equal contribution; highlighted cards mark first-author or lead works.</p>
+
+<div class="pub-group" data-year="2027">
+  <h3 class="pub-year">2027</h3>
+  <ul class="pub-list">
+    <li class="pub-item pub-item--selected" data-selected="true">
+      <div class="pub-main">
+        <span class="pub-id">C17</span>
+        <div class="pub-content">
+          <div class="pub-title">SMAT: Simple and Efficient Merge-Aware Training</div>
+          <div class="pub-authors"><strong class="author-highlight">Yanggan Gu (Co-1st)</strong>, Yuanyi Wang (Co-1st), Zhen Li, Shuo Cai, Yuhang Liu, Junzhuo Li, Zihao Wang, Hongxia Yang</div>
+          <div class="pub-venue-row">
+            <span class="pub-venue"><strong>ICLR 2027</strong></span>
+            <span class="pub-links">
+              <a class="pub-link" href="https://openreview.net/forum?id=XXErbp05BV" target="_blank" rel="noopener">OpenReview</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2609.33437" target="_blank" rel="noopener">arXiv</a>
+              <a class="pub-link" href="https://github.com/egangu/smat" target="_blank" rel="noopener">Code</a>
+              <a class="pub-link" href="https://huggingface.co/collections/yanggangu/smat-simple-and-efficient-merge-aware-training" target="_blank" rel="noopener">Models &amp; Data</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="pub-item pub-item--selected" data-selected="true">
+      <div class="pub-main">
+        <span class="pub-id">C16</span>
+        <div class="pub-content">
+          <div class="pub-title">E-PMQ: Expert-Guided Post-Merge Quantization with Merged-Weight Anchoring</div>
+          <div class="pub-authors">Wenjun Wang, <strong class="author-highlight">Yanggan Gu (Co-1st)</strong>, Shuo Cai, Yuanyi Wang, Pengkai Wang, Xuan Gan, Jianmin Wu, Hongxia Yang</div>
+          <div class="pub-venue-row">
+            <span class="pub-venue"><strong>ICLR 2027</strong></span>
+            <span class="pub-links">
+              <a class="pub-link" href="https://openreview.net/forum?id=aDeYmEcvv2" target="_blank" rel="noopener">OpenReview</a>
+              <a class="pub-link" href="https://arxiv.org/abs/2605.16882" target="_blank" rel="noopener">arXiv</a>
+              <a class="pub-link" href="https://github.com/wwjzhy/E-PMQ" target="_blank" rel="noopener">Code</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="pub-item">
+      <div class="pub-main">
+        <span class="pub-id">C15</span>
+        <div class="pub-content">
+          <div class="pub-title">MergeCodec: Learning to Compress and Compose Task Vectors</div>
+          <div class="pub-authors">Zihao Wang, <strong class="author-highlight">Yanggan Gu</strong>, Weiyang Liu</div>
+          <div class="pub-venue-row">
+            <span class="pub-venue"><strong>ICLR 2027</strong></span>
+            <span class="pub-links">
+              <a class="pub-link" href="https://openreview.net/forum?id=zJmgE0FUS0" target="_blank" rel="noopener">OpenReview</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="pub-item">
+      <div class="pub-main">
+        <span class="pub-id">C14</span>
+        <div class="pub-content">
+          <div class="pub-title">TRIAGE: Direction-Aware Mismatch Stabilization for Native NVFP4 Reinforcement Learning</div>
+          <div class="pub-authors">Zhen Li, Shuai Zhang, <strong class="author-highlight">Yanggan Gu</strong>, Yiming Zhang, Yang Yu, Mingfa Feng, Congkai Xie, Shuang Yu, Junjie Lai, Hongxia Yang</div>
+          <div class="pub-venue-row">
+            <span class="pub-venue"><strong>ICLR 2027</strong></span>
+            <span class="pub-links">
+              <a class="pub-link" href="https://openreview.net/forum?id=3TkUHSFp3e" target="_blank" rel="noopener">OpenReview</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="pub-item">
+      <div class="pub-main">
+        <span class="pub-id">C13</span>
+        <div class="pub-content">
+          <div class="pub-title">Beyond Captions: Context-Grounded Reconstruction for Biomedical Multimodal Continued Pretraining</div>
+          <div class="pub-authors">Guanghao Zhu, Zeyu Liu, Zhitian Hou, Pengkai Wang, Zhijie Sang, Yang Yu, Minheng Ni, Wenjun Wang, <strong class="author-highlight">Yanggan Gu</strong>, Shuo Cai, Congkai Xie, Jianmin Wu, Hongxia Yang</div>
+          <div class="pub-venue-row">
+            <span class="pub-venue"><strong>ICLR 2027</strong></span>
+            <span class="pub-links">
+              <a class="pub-link" href="https://openreview.net/forum?id=LRxVjdFXTa" target="_blank" rel="noopener">OpenReview</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </li>
+  </ul>
+</div>
 
 <div class="pub-group" data-year="2026">
   <h3 class="pub-year">2026</h3>
@@ -197,41 +291,6 @@ redirect_from:
             <span class="pub-links">
               <a class="pub-link" href="https://openreview.net/forum?id=aQIOppFWrT" target="_blank" rel="noopener">Paper</a>
               <a class="pub-link" href="https://github.com/wyy-code/mergepipe" target="_blank" rel="noopener">Code</a>
-            </span>
-          </div>
-        </div>
-      </div>
-    </li>
-
-    <li class="pub-item pub-item--selected" data-selected="true">
-      <div class="pub-main">
-        <span class="pub-id">Pre3</span>
-        <div class="pub-content">
-          <div class="pub-title">SMAT: Simple and Efficient Merge-Aware Training</div>
-          <div class="pub-authors"><strong class="author-highlight">Yanggan Gu (Co-1st)</strong>, Yuanyi Wang (Co-1st), Zhen Li, Shuo Cai, Yuhang Liu, Junzhuo Li, Zihao Wang, Hongxia Yang</div>
-          <div class="pub-venue-row">
-            <span class="pub-venue">Preprint, arXiv 2026</span>
-            <span class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2609.33437" target="_blank" rel="noopener">Paper</a>
-              <a class="pub-link" href="https://github.com/egangu/smat" target="_blank" rel="noopener">Code</a>
-              <a class="pub-link" href="https://huggingface.co/collections/yanggangu/smat-simple-and-efficient-merge-aware-training" target="_blank" rel="noopener">Models &amp; Data</a>
-            </span>
-          </div>
-        </div>
-      </div>
-    </li>
-
-    <li class="pub-item pub-item--selected" data-selected="true">
-      <div class="pub-main">
-        <span class="pub-id">Pre2</span>
-        <div class="pub-content">
-          <div class="pub-title">E-PMQ: Expert-Guided Post-Merge Quantization with Merged-Weight Anchoring</div>
-          <div class="pub-authors">Wenjun Wang, <strong class="author-highlight">Yanggan Gu (Co-1st)</strong>, Shuo Cai, Yuanyi Wang, Pengkai Wang, Jianmin Wu, Hongxia Yang</div>
-          <div class="pub-venue-row">
-            <span class="pub-venue">Preprint, arXiv 2026</span>
-            <span class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2605.16882" target="_blank" rel="noopener">Paper</a>
-              <a class="pub-link" href="https://github.com/wwjzhy/E-PMQ" target="_blank" rel="noopener">Code</a>
             </span>
           </div>
         </div>

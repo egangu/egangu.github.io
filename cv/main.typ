@@ -64,7 +64,7 @@ _First Author_ #h(1fr) *NeurIPS* 2025 Spotlight (CCF-A) \
 Introduces sequence-level probability fusion through preference optimization and validates it on 11 benchmarks.
 
 #link("https://arxiv.org/abs/2609.33437")[*SMAT: Simple and Efficient Merge-Aware Training*] #link("https://github.com/egangu/smat")[[Code]] #link("https://huggingface.co/collections/yanggangu/smat-simple-and-efficient-merge-aware-training")[[HF]] \
-_Co-first Author_ #h(1fr) *Preprint* 2026 \
+_Co-first Author_ #h(1fr) *ICLR* 2027 \
 Trains merge-aware experts by simulating Scale, Mask, and Perturb operations, with under 2% training-time overhead.
 
 #link("https://arxiv.org/abs/2509.24244")[*Model Merging Scaling Laws in Large Language Models*] #link("https://github.com/InfiXAI/Merging-Scaling-Law")[[Code]] \

@@ -64,7 +64,7 @@ _第一作者_ #h(1fr) *NeurIPS* 2025 Spotlight（CCF-A） \
 提出基于 Preference Optimization 的 sequence-level probability fusion，并在 11 个 benchmarks 上进行验证。
 
 #link("https://arxiv.org/abs/2609.33437")[*SMAT: Simple and Efficient Merge-Aware Training*] #link("https://github.com/egangu/smat")[[Code]] #link("https://huggingface.co/collections/yanggangu/smat-simple-and-efficient-merge-aware-training")[[HF]] \
-_共同第一作者_ #h(1fr) *预印本* 2026 \
+_共同第一作者_ #h(1fr) *ICLR* 2027 \
 通过模拟 Scale、Mask 和 Perturb 操作训练 merge-aware experts，训练开销不足 2%。
 
 #link("https://arxiv.org/abs/2509.24244")[*Model Merging Scaling Laws in Large Language Models*] #link("https://github.com/InfiXAI/Merging-Scaling-Law")[[Code]] \
