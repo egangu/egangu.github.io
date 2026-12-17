@@ -83,10 +83,6 @@ _第一作者_ #h(1fr) *ACL* 2025 Findings（CCF-A） \
 _共同第一作者_ #h(1fr) *ACL* 2025 Findings（CCF-A） \
 提出 StructFact：包含 13,407 个 queries，用于评测 heterogeneous structured knowledge 上的 reasoning。
 
-#link("https://arxiv.org/abs/2609.19553")[*From Parameters to Behaviors: A Survey of Model Fusion for Large Language Models*] #link("https://github.com/Baicaihaochi/Awesome-Model-Fusion-Survey")[[Resources]] \
-_共同第一作者_ #h(1fr) *EMNLP* 2026 Findings（CCF-B） \
-构建涵盖 parameter-level、prediction-level 与 behavior-level methods 的统一 Model Fusion taxonomy。
-
 == 荣誉与奖励
 #chiline()
 

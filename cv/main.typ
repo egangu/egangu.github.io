@@ -83,10 +83,6 @@ Distills full preference distributions into small language models for more preci
 _Co-first Author_ #h(1fr) *ACL* 2025 Findings (CCF-A) \
 Introduces StructFact, a 13,407-query benchmark for reasoning over heterogeneous structured knowledge.
 
-#link("https://arxiv.org/abs/2609.19553")[*From Parameters to Behaviors: A Survey of Model Fusion for Large Language Models*] #link("https://github.com/Baicaihaochi/Awesome-Model-Fusion-Survey")[[Resources]] \
-_Co-first Author_ #h(1fr) *EMNLP* 2026 Findings (CCF-B) \
-Provides a unified taxonomy of model fusion spanning parameter-, prediction-, and behavior-level methods.
-
 == Honors and Awards
 #chiline()
 
