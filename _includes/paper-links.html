@@ -1,0 +1,5 @@
+<div class="resources">
+  {% for link in include.paper.links %}
+    <a href="{{ link.url | escape }}" target="_blank" rel="noopener">{{ link.label | escape }}</a>
+  {% endfor %}
+</div>

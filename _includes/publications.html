@@ -1,0 +1,58 @@
+{% assign papers = site.data.publications %}
+{% assign lead = papers | where: "lead", true %}
+{% assign years = papers | group_by: "year" %}
+<section id="publications">
+  <div id="all-publications">
+    <a class="return" href="#publications">← Selected work</a>
+    <div class="section-head">
+      <h2>Publications</h2>
+      <div class="filters" role="group" aria-label="Filter publications">
+        <label><input type="radio" name="papers" value="all" checked>All ({{ papers.size }})</label>
+        <label><input type="radio" name="papers" value="lead">Lead ({{ lead.size }})</label>
+      </div>
+    </div>
+    <p class="note">Lead includes first authorship, equal contributions (Co-1st) and project leadership.</p>
+    {% for year in years %}
+      <div class="year">
+        <h3>{{ year.name }}</h3>
+        {% for paper in year.items %}
+          <article class="paper{% if paper.lead %} lead{% endif %}">
+            <h4><a href="{{ paper.links.first.url | escape }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a></h4>
+            <p class="authors">{{ paper.authors | escape | replace: 'Yanggan Gu', '<strong>Yanggan Gu</strong>' }}</p>
+            <div class="details">
+              <span>{{ paper.venue | escape }}
+                {% if paper.spotlight %}
+                  <em>Spotlight</em> <span class="rate">({{ paper.spotlight }} of main-track submissions)</span>
+                {% endif %}
+              </span>
+              {% include paper-links.html paper=paper %}
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+  <div id="selected">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <a href="#all-publications">All publications ({{ papers.size }}) <span aria-hidden="true">→</span></a>
+    </div>
+    {% for paper in papers %}
+      {% if paper.feature %}
+        <article class="work">
+          <div class="meta">
+            {{ paper.feature.venue | default: paper.venue | escape }}
+            {% if paper.spotlight %}<em>Spotlight</em>{% endif %}
+          </div>
+          <div>
+            <h3>
+              <a href="{{ paper.links.first.url | escape }}" title="{{ paper.title | escape }}" target="_blank" rel="noopener">{{ paper.feature.name }}<span class="dot"> · </span>{{ paper.feature.subtitle | escape }}</a>
+            </h3>
+            <p>{{ paper.feature.summary | escape }}</p>
+            {% include paper-links.html paper=paper %}
+          </div>
+        </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>

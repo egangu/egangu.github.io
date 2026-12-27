@@ -61,31 +61,4 @@
     color: $text-color;
     background: transparent;
   }
-
-  .ipa {
-    color: $gray;
-    font-family: $sans-serif;
-    font-size: 0.95em;
-  }
-
-  .author-highlight {
-    color: #be123c;
-    font-weight: 700;
-  }
-
-  .pub-badge {
-    display: inline-block;
-    margin-left: 0.25em;
-    padding: 0.08em 0.48em;
-    color: #be123c;
-    font-size: 0.78em;
-    font-weight: 700;
-    line-height: 1.35;
-    letter-spacing: 0.01em;
-    white-space: nowrap;
-    vertical-align: baseline;
-    background: rgba(190, 18, 60, 0.08);
-    border: 1px solid rgba(190, 18, 60, 0.24);
-    border-radius: 999px;
-  }
 }

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    {% include head/custom.html %}
+    <link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}">
+  </head>
+  <body id="top">
+    <nav aria-label="Main">
+      {% if page.url == '/' %}
+        <a class="signature" href="#marine-life" aria-label="Outside the lab — marine life" title="A whale shark. Find out why.">
+          {% include whale-shark.svg %}
+        </a>
+      {% else %}
+        <a class="signature" href="{{ '/' | relative_url }}" aria-label="{{ site.author.name }} — home" title="Back to home">
+          {% include whale-shark.svg %}
+        </a>
+      {% endif %}
+      <div>
+        {% for item in site.data.navigation.main %}
+          {% if item.url == page.url %}
+            <a href="{{ item.url | relative_url }}" aria-current="page">{{ item.title }}</a>
+          {% elsif item.url == site.author.cv %}
+            <a href="{{ item.url | relative_url }}" target="_blank" rel="noopener">{{ item.title }} <span aria-hidden="true">↗</span></a>
+          {% else %}
+            <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </nav>
+    <main>
+      {{ content }}
+    </main>
+    <footer>
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+    {% include analytics.html %}
+  </body>
+</html>

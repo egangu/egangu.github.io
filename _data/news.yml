@@ -1,0 +1,18 @@
+- month: "2026-12"
+  text: ICLR 2027 accepted five of our papers, including [SMAT](https://openreview.net/forum?id=XXErbp05BV) and [E-PMQ](https://openreview.net/forum?id=aDeYmEcvv2).
+- month: "2026-11"
+  text: We released [InfiX-V1](https://arxiv.org/abs/2611.41324), a 209B mixture-of-experts language model.
+- month: "2026-10"
+  text: NeurIPS named me a Top Reviewer for 2026.
+- month: "2026-09"
+  text: We released [SMAT](https://arxiv.org/abs/2609.33437), along with [code](https://github.com/egangu/smat) and [models & data](https://huggingface.co/collections/yanggangu/smat-simple-and-efficient-merge-aware-training).
+- month: "2026-09"
+  text: NeurIPS accepted [FeatCal](https://arxiv.org/abs/2605.13030) (Spotlight), [Geometry Conflict](https://arxiv.org/abs/2605.09608) and [NPCBench](https://arxiv.org/abs/2611.08369).
+- month: "2026-08"
+  text: Our [survey of model fusion](https://arxiv.org/abs/2609.19553) was accepted to EMNLP 2026 Findings.
+- month: "2026-05"
+  text: ICML accepted our paper on [scaling laws for model merging](https://arxiv.org/abs/2509.24244).
+- month: "2025-09"
+  text: NeurIPS accepted [InfiFPO](https://arxiv.org/abs/2505.13878) (Spotlight) and [InfiGFusion](https://arxiv.org/abs/2505.13893).
+- month: "2025-05"
+  text: ACL Findings accepted [PAD](https://aclanthology.org/2025.findings-acl.822/) and [StructFact](https://aclanthology.org/2025.findings-acl.391/).

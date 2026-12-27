@@ -3,7 +3,11 @@
 <link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
 <link rel="icon" type="image/png" sizes="16x16" href="{{ '/images/favicon-16x16.png' | relative_url }}">
 <link rel="manifest" href="{{ '/images/site.webmanifest' | relative_url }}">
+{% if page.layout == "home" %}
+<meta name="theme-color" content="#fffefa">
+{% else %}
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="{{ '/assets/css/academicons.min.css' | relative_url }}"/>
+{% endif %}
 
 <!-- end custom head snippets -->
