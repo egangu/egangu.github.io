@@ -72,9 +72,60 @@ nav div span { color: var(--link); font-size: 14px; }
 }
 .portrait {
   grid-area: 1 / 2 / 4 / 3;
+  position: relative;
   width: 100%;
-  height: auto;
+  aspect-ratio: 4 / 5;
+  -webkit-tap-highlight-color: transparent;
+}
+.portrait button {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
   border-radius: 6px;
+  overflow: hidden;
+  background: none;
+  cursor: pointer;
+}
+.portrait img { width: 100%; height: 100%; object-position: 50% 85%; }
+.portrait img[hidden] { display: none; }
+.portrait .beach { transform: scale(1.18); transform-origin: 46% 90%; }
+.portrait .street { transform: scale(1.65); transform-origin: 42% 55%; }
+.photo-status { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+.photo-picker {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: center;
+  padding-block: 10px 2px;
+  border-radius: 0 0 6px 6px;
+  background: linear-gradient(transparent, rgb(0 0 0 / 45%));
+  pointer-events: none;
+}
+.photo-picker input {
+  appearance: none;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  background: radial-gradient(circle, white 2.5px, transparent 3px);
+  filter: drop-shadow(0 1px 2px rgb(0 0 0 / 40%));
+  opacity: .6;
+  pointer-events: auto;
+  cursor: pointer;
+}
+.photo-picker input:hover { opacity: 1; }
+.photo-picker input:checked { opacity: 1; background: radial-gradient(circle, white 3.5px, transparent 4px); }
+.photo-picker input:focus-visible { outline: 2px solid white; outline-offset: -3px; }
+#photo-caption {
+  position: absolute;
+  top: calc(100% + 7px);
+  width: 100%;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  white-space: nowrap;
 }
 .bio { margin: 16px 0 20px; line-height: 1.65; font-size: 17px; letter-spacing: -.012em; }
 .bio p + p { margin-top: 6px; }
@@ -187,9 +238,14 @@ footer a { color: var(--muted); }
   nav div a { font-size: 14px; }
   .intro { grid-template-columns: 1fr 94px; column-gap: 16px; margin: 40px 0 42px; }
   h1 { font-size: 41px; }
-  .portrait { grid-area: 1 / 2 / 2 / 3; height: 100px; object-position: 50% 25%; }
+  .portrait { grid-area: 1 / 2 / 2 / 3; height: 100px; }
+  .portrait img:first-child { object-position: 50% 25%; }
+  .photo-picker { padding-block: 3px 0; }
+  .photo-picker input { background: radial-gradient(circle, white 2px, transparent 2.5px); }
+  .photo-picker input:checked { background: radial-gradient(circle, white 3px, transparent 3.5px); }
+  #photo-caption { top: calc(100% + 4px); right: 0; width: auto; font-size: 11px; }
   .bio, .contacts { grid-column: 1 / -1; }
-  .bio { margin: 18px 0 13px; }
+  .bio { margin: 34px 0 13px; }
   .contacts { gap: 0 18px; font-size: 14px; }
   .work { grid-template-columns: 1fr; gap: 6px; padding: 21px 0 17px; }
   .meta { padding-top: 0; display: flex; align-items: baseline; gap: 12px; font-size: 13.5px; }

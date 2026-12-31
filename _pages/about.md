@@ -11,7 +11,20 @@ redirect_from:
 
 <header class="intro" id="about-me">
   <h1>{{ site.author.name }} <span lang="zh-CN" title="[jɑŋ kan ku]">辜仰淦</span></h1>
-  <img class="portrait" src="{{ site.author.avatar | relative_url }}" width="600" height="750" alt="{{ site.author.name }}">
+  <div class="portrait" role="group" aria-label="Photos of {{ site.author.name }}">
+    <button type="button" aria-label="Next photo" title="Next photo" aria-describedby="photo-caption">
+      <img src="{{ site.author.avatar | relative_url }}" width="600" height="750" alt="{{ site.author.name }} in Korea">
+      <img class="beach" src="{{ '/images/neurips-2026-beach.webp' | relative_url }}" width="600" height="800" alt="{{ site.author.name }} at the beach in Sydney" hidden>
+      <img class="street" src="{{ '/images/neurips-2026-street.webp' | relative_url }}" width="600" height="800" alt="{{ site.author.name }} on a street in Sydney" hidden>
+    </button>
+    <div class="photo-picker">
+      <input type="radio" name="photo" aria-label="ICML 2026 in Korea" value="ICML 2026 · Korea" checked>
+      <input type="radio" name="photo" aria-label="NeurIPS 2026 in Sydney, beach" value="NeurIPS 2026 · Sydney">
+      <input type="radio" name="photo" aria-label="NeurIPS 2026 in Sydney, street" value="NeurIPS 2026 · Sydney">
+    </div>
+    <span id="photo-caption">ICML 2026 · Korea</span>
+    <span class="photo-status" role="status"></span>
+  </div>
   <div class="bio">
     <p>I’m a PhD student at <a href="https://www.polyu.edu.hk/">Hong Kong PolyU</a>, advised by <a href="https://www4.comp.polyu.edu.hk/~hongxyang/">Hongxia Yang</a>.</p>
     <p>I study how to combine the skills of specialist language models through model merging and on-policy distillation.</p>
@@ -24,6 +37,7 @@ redirect_from:
     <a href="{{ site.author.dblp }}" target="_blank" rel="noopener">DBLP</a>
   </div>
 </header>
+<script type="module" src="{{ '/assets/js/portrait.js' | relative_url }}"></script>
 
 {% include publications.html %}
 
