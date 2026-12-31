@@ -75,7 +75,7 @@ redirect_from:
       <li><time datetime="2021-11">2021</time><p><strong>National Encouragement Scholarship</strong> · <a href="https://edu.gd.gov.cn/zwgknew/gsgg/content/post_3678694.html">Notice</a></p></li>
       <li><time datetime="2021-11">2021</time><p><strong>1st Prize</strong> at the 9th “China Software Cup” College Student Design Competition · <a href="https://www.cnsoftbei.com/content-1-565-1.html">Award</a></p></li>
     </ul>
-    <p id="service">I review for ICML, ICLR, NeurIPS, ACL Rolling Review and TMLR.</p>
+    <p id="service">I review for ICML, ICLR, NeurIPS, CVPR, ACL Rolling Review and TMLR.</p>
   </details>
   <figure id="marine-life">
     <a href="{{ '/images/marine-life.jpg' | relative_url }}">
