@@ -12,16 +12,13 @@ redirect_from:
 <header class="intro" id="about-me">
   <h1>{{ site.author.name }} <span lang="zh-CN" title="[jɑŋ kan ku]">辜仰淦</span></h1>
   <div class="portrait" role="group" aria-label="Photos of {{ site.author.name }}">
-    <button type="button" aria-label="Next photo" title="Next photo" aria-describedby="photo-caption">
-      <img src="{{ site.author.avatar | relative_url }}" width="600" height="750" alt="{{ site.author.name }} in Korea">
-      <img class="beach" src="{{ '/images/neurips-2026-beach.webp' | relative_url }}" width="600" height="800" alt="{{ site.author.name }} at the beach in Sydney" hidden>
-      <img class="street" src="{{ '/images/neurips-2026-street.webp' | relative_url }}" width="600" height="800" alt="{{ site.author.name }} on a street in Sydney" hidden>
+    <button type="button" class="photo-prev" aria-label="Previous photo"></button>
+    <button type="button" class="photo-zoom" aria-label="Enlarge photo" aria-haspopup="dialog" aria-describedby="photo-caption">
+      <img src="{{ site.author.avatar | relative_url }}" width="600" height="750" alt="{{ site.author.name }} in Korea" data-caption="ICML 2026 · Korea">
+      <img class="beach" src="{{ '/images/neurips-2026-beach.webp' | relative_url }}" width="600" height="800" alt="{{ site.author.name }} at the beach in Sydney" data-caption="NeurIPS 2026 · Sydney" hidden>
+      <img class="street" src="{{ '/images/neurips-2026-street.webp' | relative_url }}" width="600" height="800" alt="{{ site.author.name }} on a street in Sydney" data-caption="NeurIPS 2026 · Sydney" hidden>
     </button>
-    <div class="photo-picker">
-      <input type="radio" name="photo" aria-label="ICML 2026 in Korea" value="ICML 2026 · Korea" checked>
-      <input type="radio" name="photo" aria-label="NeurIPS 2026 in Sydney, beach" value="NeurIPS 2026 · Sydney">
-      <input type="radio" name="photo" aria-label="NeurIPS 2026 in Sydney, street" value="NeurIPS 2026 · Sydney">
-    </div>
+    <button type="button" class="photo-next" aria-label="Next photo"></button>
     <span id="photo-caption">ICML 2026 · Korea</span>
     <span class="photo-status" role="status"></span>
   </div>
@@ -37,6 +34,14 @@ redirect_from:
     <a href="{{ site.author.dblp }}" target="_blank" rel="noopener">DBLP</a>
   </div>
 </header>
+
+<dialog class="photo-viewer" aria-label="Photos of {{ site.author.name }}">
+  <button type="button" class="photo-close" aria-label="Close" autofocus>×</button>
+  <button type="button" class="photo-prev" aria-label="Previous photo"></button>
+  <img alt="">
+  <button type="button" class="photo-next" aria-label="Next photo"></button>
+  <span role="status"></span>
+</dialog>
 <script type="module" src="{{ '/assets/js/portrait.js' | relative_url }}"></script>
 
 {% include publications.html %}
